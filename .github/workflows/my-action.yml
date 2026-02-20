@@ -1,0 +1,15 @@
+name: My First Action
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: 23f3000375@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
